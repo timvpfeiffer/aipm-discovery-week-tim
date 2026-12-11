@@ -24,6 +24,12 @@ Main inputs: the `robodk-smoke-test` repo (code, tests, `reports/Local robot age
 | E13 | Safety functions need safety-rated hardware or software (ISO 10218:2025, ISO 13849); Python guards are not safety functions | Evidence | ANSI; ISO TR 5469 | High | None | Restate the safety claim |
 | E14 | Adding an AI command layer may count as a *substantial modification* under the EU Machinery Regulation | Evidence (legal reading) | EUR-Lex 2023/1230 | Medium | Interpretation, not legal advice | Legal check before any pilot |
 | E15 | Only about 2% of US firms use robots | Evidence | NBER w30659 | High | US data | Size the segment for the EU |
+| E16 | Germany: 449 robots per 10,000 manufacturing workers, highest in Europe, top 4 worldwide | Evidence | IFR World Robotics 2025; GTAI press release | High | IFR and GTAI disagree on rank (3rd vs 4th) | None |
+| E17 | Germany's skilled-worker gap grows 47% to about 723,000 by 2029; mechatronics is among the shortage jobs | Evidence | IW Köln, Kurzbericht 61/2026 | Medium | Trend projection, not a forecast | None |
+| E18 | VDMA expects German robotics and automation sales to fall 5% to €14.1bn in 2026 | Evidence | VDMA R+A forecast, Feb 2026 | High | Market contraction, not a lack of need | Frame as "get more from robots already owned" |
+| E19 | KUKA reports up to 80% faster programming of simple tasks with iiQWorks.Copilot | Evidence (vendor claim) | Microsoft customer story; KUKA iiMagazine 2025 | Low | Marketing claim | Measure our own speed-up |
+| D3 | Market focus: Germany first | Decision | Team, 2026-12-10 | n/a | None | None |
+| D4 | Value framing: the agent speeds up experts and lets operators make routine changes; it does not replace experts | Decision | Team, 2026-12-10 | n/a | None | Time the expert speed-up in the capstone |
 | P1 | In SME robot cells, small changes (new part count, stacking pattern, position offset) often wait days for the integrator or the one in-house expert | Practitioner | Team experience (Tim) | Medium | One person's view; **add a concrete example** | Confirm in 3–5 interviews |
 | P2 | Operators know the process well but cannot edit RAPID or URScript; they work around the robot (manual handling) rather than change it | Practitioner | Team experience (Tim) | Medium | **Add the setting and frequency** | Observe one changeover |
 | P3 | Many changeovers also need gripper, fixture or vision changes, so software is often not the bottleneck | Practitioner | Team experience (Tim) | Medium | Share of cases unknown | Ask for the share in interviews |
